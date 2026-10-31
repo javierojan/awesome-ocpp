@@ -53,6 +53,7 @@ one line per entry, alphabetical within a section, no marketing copy.
 
 - [JavaIsJavaScript/OCPP-1.6-CP-Simulator](https://github.com/JavaIsJavaScript/OCPP-1.6-CP-Simulator) - Single-page browser simulator for OCPP 1.6J. Rough, but nothing to install.
 - [JavaIsJavaScript/OCPP-2.0-CP-Simulator](https://github.com/JavaIsJavaScript/OCPP-2.0-CP-Simulator) - The same idea for OCPP 2.0.
+- [javierojan/ocpp-virtual-charger](https://github.com/javierojan/ocpp-virtual-charger) - OCPP 1.6J wall charger for the browser or Node.js, no dependencies: full sessions, network outages with queued MeterValues, Reset/ChangeAvailability that act, and AuthorizationKey provisioning in Node. [Live demo](https://askacharge.com/askacharge/virtual-charger/). Disclosure: by the maintainers of this list.
 - [kubarskii/OCPP-J-CP-Simulator](https://github.com/kubarskii/OCPP-J-CP-Simulator) - Simple OCPP 1.6 charge point simulator.
 - [matth-x/MicroOcppSimulator](https://github.com/matth-x/MicroOcppSimulator) - Runs the MicroOcpp firmware library on a desktop, so the simulator behaves like real embedded hardware.
 - [oglimmer/scriptable-ocpp-chargepoint-simulator](https://github.com/oglimmer/scriptable-ocpp-chargepoint-simulator) - Scriptable OCPP 1.6J simulator for automated test scenarios.
