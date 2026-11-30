@@ -58,7 +58,7 @@ one line per entry, alphabetical within a section, no marketing copy.
 - [matth-x/MicroOcppSimulator](https://github.com/matth-x/MicroOcppSimulator) - Runs the MicroOcpp firmware library on a desktop, so the simulator behaves like real embedded hardware.
 - [oglimmer/scriptable-ocpp-chargepoint-simulator](https://github.com/oglimmer/scriptable-ocpp-chargepoint-simulator) - Scriptable OCPP 1.6J simulator for automated test scenarios.
 - [ozgurbayram/OCPPSimulator](https://github.com/ozgurbayram/OCPPSimulator) - Web-based simulator for testing chargers and CSMS integrations.
-- - [Rey](https://rey.learnevcharging.com) - Browser-based virtual charge point for OCPP 1.6, 2.0.1 and 2.1. Connects to your own CSMS over wss:// or a built-in demo CSMS. Free, no install.
+- Rey](https://rey.learnevcharging.com) - Browser-based virtual charge point for OCPP 1.6, 2.0.1 and 2.1. Connects to your own CSMS over wss:// or a built-in demo CSMS. Free, no install.
 - [SAP/e-mobility-charging-stations-simulator](https://github.com/SAP/e-mobility-charging-stations-simulator) - OCPP-J simulator able to run many stations at once; good for load tests.
 - [shiv3/ocpp-cp-simulator](https://github.com/shiv3/ocpp-cp-simulator) - Charge point simulator built for AI-agent testing and CSMS development.
 - [solidstudiosh/ocpp-virtual-charge-point](https://github.com/solidstudiosh/ocpp-virtual-charge-point) - Terminal-based, configurable virtual charging station.
