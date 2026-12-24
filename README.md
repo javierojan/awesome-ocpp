@@ -92,6 +92,7 @@ driven by an agent. Listed only if the OpenAPI document or equivalent is public.
 
 ## Testing and certification
 
+- [EVtivity Lab](https://lab.evtivity.com) - Free hosted tool that tests a real charger over OCPP 1.6J, 2.0.1 and 2.1 with guided steps, a live message log and a PDF report. No account needed. Not an official certification.
 - [OCA certification and the OCTT](https://openchargealliance.org/certification/) - The OCPP Compliance Testing Tool and the official certification programme. Note the difference: a product can be *tested* with the OCTT without being *certified* by the Alliance.
 
 ## Reading
