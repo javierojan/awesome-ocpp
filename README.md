@@ -85,6 +85,7 @@ Commercial platforms that publish a machine-readable API contract, so they can b
 driven by an agent. Listed only if the OpenAPI document or equivalent is public.
 
 - [askacharge.com](https://askacharge.com/askacharge/docs.html) - OCPP 1.6J / 2.0.1 and OCPI 2.2 CSMS for small and medium operators, flat €20/month. Public [OpenAPI](https://askacharge.com/askacharge/openapi.json), a [remote MCP server](https://github.com/javierojan/askacharge-mcp) for AI agents and a [Python SDK](https://github.com/javierojan/askacharge-python). Disclosure: this list is maintained by the people behind it.
+- [EzDIS](https://www.ezdis.net/en/free-ocpp-server) - OCPP 1.6J / 2.0.1 and OCPI 2.2.1 / 2.3.0 CSMS (1st charger free, flat monthly tiers, 0% per-kWh commission). Public [remote MCP server](https://www.ezdis.net/en/connect-ai-mcp) with [MCP server card](https://www.ezdis.net/.well-known/mcp/server-card.json) and open-source [Home Assistant integration](https://github.com/EzDIS-App/Home-Assistant-EzDIS).
 
 ## Data and maps
 
@@ -92,6 +93,7 @@ driven by an agent. Listed only if the OpenAPI document or equivalent is public.
 
 ## Testing and certification
 
+- [EzDIS OCPP Live Test Server](https://www.ezdis.net/en/free-ocpp-server/ocpp-test-server) - Free no-signup online OCPP 1.6J / 2.0.1 tester over ws/wss for real chargers with live frame inspection (BootNotification, Heartbeat, StatusNotification, MeterValues), downloadable raw frames and shareable reports. Not an official certification.
 - [OCA certification and the OCTT](https://openchargealliance.org/certification/) - The OCPP Compliance Testing Tool and the official certification programme. Note the difference: a product can be *tested* with the OCTT without being *certified* by the Alliance.
 
 ## Reading
